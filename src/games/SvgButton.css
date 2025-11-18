@@ -1,0 +1,6 @@
+.svgButton {
+  fill: blue;
+}
+.svgButton:hover {
+  fill: red;
+}
