@@ -77,7 +77,7 @@ export class WMGridController extends GameControllerBase implements WMController
         await this.setCurrentPhase(Phase.fetchStimulus);
         this.clickedIds = [];
         const stim = await this.proxyApi.getStimulus();
-        // console.log("stim", stim);
+        console.log("stim", stim);
         await this.prepareStartSequence(stim?.stim, stim?.commands);
 
         return true;
@@ -85,7 +85,6 @@ export class WMGridController extends GameControllerBase implements WMController
 
     async startStimuli(stim: IStimuli, sol?: ISolution) {
         const cmds = this.proxyApi.setStimuli(stim, sol);
-        // console.log("startStimuli", cmds);
         await this.prepareStartSequence(stim, cmds);
     }
 
@@ -104,7 +103,6 @@ export class WMGridController extends GameControllerBase implements WMController
 
     protected async executeCommandSequence(cmds: Cmd[]) {
         const executer = new CommandSequenceExecuter(this._signals);
-        // console.log("executeCommandSequence", cmds)
         await executer.executeSequence(cmds);
     }
 

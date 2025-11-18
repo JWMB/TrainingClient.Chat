@@ -1,5 +1,5 @@
 import { ApiWrapper } from "./apiWrapper";
-import { LoginResult, Meta, LevelInfo, GameDefinition, EnterGameResult, EnterPhaseResultEx, EnterPhaseResult, PhaseDefinition, IStimuli, StimuliAndSolution, ResponseResultExtended, IResponseAnalysisResult2, IMeta } from "./nswagclient";
+import { LoginResult, Meta, LevelInfo, GameDefinition, EnterGameResult, EnterPhaseResultEx, EnterPhaseResult, PhaseDefinition, IStimuli, StimuliAndSolution, ResponseResultExtended, IResponseAnalysisResult2 } from "./nswagclient";
 
 export type FakeApiResponses = {
 	availableActivities?: GameDefinition[],

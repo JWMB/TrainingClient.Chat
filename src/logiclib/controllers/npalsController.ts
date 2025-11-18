@@ -1,7 +1,7 @@
-import { ArrayUtils } from "../../utils";
+import { ArrayUtils } from "../../logiclib/utils";
 import { ApiWrapper } from "../apiWrapper";
 import { SignalX1, SignalX1Public } from "../signals";
-import { GameController, GameControllerUtils, GameSignalsBase, GameSignalsPublic, Phase } from "./gameController";
+import { type GameController, GameControllerUtils, GameSignalsBase, type GameSignalsPublic, Phase } from "./gameController";
 
 export type BarType = "COLORS/BARS" | "BARS" | "2COLOR" | "COLORS/BARS/NUMBERS" | "BARS/NUMBERS" | "HIDDENBARIGHT/NUMBERS" | "NUMBERS";
 

@@ -1,7 +1,6 @@
-import { Logger } from "../../lib/Logger";
 import { ApiWrapper } from "../apiWrapper";
 import { SignalX1, SignalX1Public } from "../signals";
-import { GameControllerBase, GameControllerUtils, GameSignalsBase, Phase, type GameController, type GameSignalsPublic } from "./gameController";
+import { GameControllerBase, GameControllerUtils, GameSignalsBase, Phase, type GameSignalsPublic } from "./gameController";
 
 export type ProblemArgs = { problem: NlStimuli };
 export type SolvedPartialArgs = { value: number };
@@ -95,7 +94,7 @@ export class NumberlineController extends GameControllerBase { //implements Game
         if (!problemString) problemString = `[[8.0],8.0,[0.0,10.0,1.0,false,1.0,0.0,0.0,"5"],[0,0,false,""]]`;
         const splitProblemString = JSON.parse(problemString);
         if (splitProblemString.length < 4) {
-            Logger.error("incorrect nl data", problemString);
+            console.error("incorrect nl data", problemString);
         }
 
         const parseNlData = (split: any[]) => {

@@ -1,8 +1,8 @@
-import { ObjectUtils } from "../../utils";
+import { ObjectUtils } from "../../logiclib/utils";
 import { ApiWrapper } from "../apiWrapper";
 import { SignalX1, SignalX1Public } from "../signals";
 import { GameControllerUtils, GameSignalsBase, Phase, type GameController, type GameSignalsPublic } from "./gameController";
-import { AddItemArgs } from "./wmController";
+import { type AddItemArgs } from "./wmController";
 
 export interface GameSignalsPublicNVR extends GameSignalsPublic {
     get setDragTargets(): SignalX1Public<DragTargetsArgs>;

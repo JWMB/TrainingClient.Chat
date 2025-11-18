@@ -15,7 +15,7 @@ import { marked } from 'marked';
 import { getCookie, getCookies, stringIsHtml } from "./utils2";
 
 class StupidGlobalState {
-    static loggedIn: boolean = false;
+    static loggedIn: boolean = true;
     static currentGameId?: string;
 }
 

@@ -1,4 +1,4 @@
-import { StringUtils } from "../utils";
+import { StringUtils } from "../logiclib/utils";
 import { ApiWrapperAutologin, ApiWrapper } from "./apiWrapper";
 import { ApiWrapperFake } from "./ApiWrapperFake";
 import { AudioMgr } from "./audio";
